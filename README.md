@@ -39,6 +39,10 @@ Academic group project exploring RESTful services, Java 17, Spring Boot, MongoDB
 
 Static HTML, CSS and JavaScript portfolio presenting development experience, academic background and project work.
 
+### [Traffic Offence Management Information System](https://github.com/chadrackirabaruta/Traffic-offence-Mis)
+
+A traffic offence information management project. Repository documentation is available; application source code and technology details are pending upload.
+
 ## Technical skills
 
 | Area | Technologies |
