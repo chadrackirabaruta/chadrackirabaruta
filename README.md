@@ -23,7 +23,7 @@ A Laravel-based business management application for brick manufacturing and sale
 
 [Explore the source code and project documentation](https://github.com/chadrackirabaruta/BRICAM)
 
-### [Calpo — Inventory & Sales Management System](https://github.com/chadrackirabaruta/calpo-inventory-sales)
+### [TradeFlow — Inventory & Sales Management Platform](https://github.com/chadrackirabaruta/tradeflow)
 
 An original full-stack Laravel application for inventory, purchasing, sales, customer and supplier management, PDF invoices, stock reporting and business analytics. Includes session authentication and feature-level permissions.
 
