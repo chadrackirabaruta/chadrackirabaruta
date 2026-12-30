@@ -41,7 +41,9 @@ Static HTML, CSS and JavaScript portfolio presenting development experience, aca
 
 ### [Traffic Offence Management Information System](https://github.com/chadrackirabaruta/Traffic-offence-Mis)
 
-A traffic offence information management project. Repository documentation is available; application source code and technology details are pending upload.
+A portfolio adaptation of the original Smart Traffic Fine Management System, with four role-specific PHP/MySQL portals, traffic offence reporting, driver and vehicle records, ticket tracking, and SMS and payment integration interfaces. Original contributors are credited; the published version excludes operational records and credentials.
+
+**Stack:** PHP · MySQL · JavaScript · Bootstrap · jQuery · DataTables
 
 ## Technical skills
 
