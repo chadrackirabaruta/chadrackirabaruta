@@ -1,6 +1,6 @@
 # Chadrack Irabaruta
 
-**Full-Stack Software Developer | PHP · Laravel · REST APIs · React**
+**Full-Stack Software Developer | PHP · Laravel · REST APIs · React.js**
 
 I develop database-driven web applications for real business workflows, from inventory and sales to payment integrations and reporting. My focus is backend engineering, relational data modeling, MVC architecture and practical frontend development.
 
@@ -24,7 +24,7 @@ I develop database-driven web applications for real business workflows, from inv
 | Area | Technologies and practices |
 | --- | --- |
 | Backend | PHP, Laravel, MVC, REST APIs, Java/Spring Boot |
-| Frontend | JavaScript, React, Blade, Livewire, HTML, CSS, Bootstrap, Tailwind |
+| Frontend | JavaScript, React.js, Blade, Livewire, HTML, CSS, Bootstrap, Tailwind |
 | Database | MySQL, SQL, Eloquent ORM, relational database design |
 | Development | Git, GitHub, input validation, authentication, debugging, API integration |
 | Research | Applied AI, information systems, digital archives |
