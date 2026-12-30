@@ -8,7 +8,7 @@ Based in Italy · Open to software development opportunities, including remote a
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/irabaruta-chadrack-375999208/) [![GitHub](https://img.shields.io/badge/GitHub-Projects-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/chadrackirabaruta?tab=repositories)
 
-## Featured project
+## Featured projects
 
 ### [BRICAM — Production & Sales Management System](https://github.com/chadrackirabaruta/BRICAM)
 
@@ -22,6 +22,22 @@ A Laravel-based business management application for brick manufacturing and sale
 **Stack:** PHP · Laravel 12 · Blade · Livewire · JavaScript · SQL · Vite
 
 [Explore the source code and project documentation](https://github.com/chadrackirabaruta/BRICAM)
+
+### [ARCHIVIA — Evidence-Aware AI for Digital Archives](https://github.com/chadrackirabaruta/ARCHIVIA)
+
+**In progress · Research and prototype stage**
+
+A proposed archival platform for digitization, OCR, document discovery, evidence-cited AI answers and human-reviewed investigation of possible collection gaps. Requirements, database design and a synthetic-data interactive prototype have been prepared; backend implementation is pending review.
+
+**Planned stack:** Laravel · PHP · MySQL · Python OCR · Retrieval-Augmented Generation (RAG)
+
+### [Product & Order Services](https://github.com/chadrackirabaruta/Web-Services-and-Service-Oriented-Architecture)
+
+Academic group project exploring RESTful services, Java 17, Spring Boot, MongoDB and MySQL. Includes independent product and order modules and an experimental Kafka event listener.
+
+### [Personal Developer Portfolio](https://github.com/chadrackirabaruta/chadrackirabaruta.github.io)
+
+Static HTML, CSS and JavaScript portfolio presenting development experience, academic background and project work.
 
 ## Technical skills
 
